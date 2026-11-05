@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Personal Assistant</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; line-height: 1.7; color: #1f2328; background: #ffffff; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  a { color: #0b57d0; }
+  .ja { color: #444; }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p>Personal Assistant (the "app") is a private, single-user desktop application used only by its owner on the owner's own Windows PC. Last updated: 2026-11-05.</p>
+<p class="ja">Personal Assistant（以下「このアプリ」）は、持ち主ひとりだけが自分の Windows PC で使う個人用のアプリです。最終更新：2026-11-05。</p>
+
+<h2>1. Data the app accesses</h2>
+<p>With the owner's consent, the app uses the Google Calendar API with read-only access (<code>https://www.googleapis.com/auth/calendar.events.readonly</code>) to the owner's primary calendar only. While the app is running, it periodically reads only today's and tomorrow's events. From each event it uses only the title, start time, end time, whether it is an all-day event, and whether a location is set. Event descriptions, attendees, meeting links, and the location text are discarded and are not used.</p>
+<p class="ja">持ち主の同意のもと、Google Calendar API を読み取り専用の権限で使い、持ち主のメインのカレンダーだけを読みます。アプリが動いている間、今日と明日の予定だけを定期的に読みます。予定から使うのは、件名・開始時刻・終了時刻・終日かどうか・場所が設定されているかどうか、だけです。説明・参加者・会議のリンク・場所の文字は捨て、使いません。</p>
+
+<h2>2. How the data is used</h2>
+<ul>
+<li>To show today's and tomorrow's events on the owner's own screen.</li>
+<li>To answer the owner's questions about their schedule. Requests that do not mention the schedule are handled without any calendar data. When the owner's request mentions their schedule, the title, start and end times, and whether a location is set for today's and tomorrow's events may be sent to the Anthropic Claude service solely to generate the answer the owner asked for. Location text, descriptions, attendees, and meeting links are never sent. Event titles are sent as written, except that links and invisible control characters are removed, so other text the owner put in a title is handled the same way.</li>
+</ul>
+<p class="ja">持ち主の画面に今日と明日の予定を表示するためと、持ち主の予定についての質問に答えるためにだけ使います。予定に触れない頼みごとには、予定のデータを使いません。持ち主の頼みごとが予定に触れたときは、持ち主が求めた答えを作る目的だけのために、今日と明日の予定の件名・開始と終了の時刻・場所が設定されているかどうかを Anthropic の Claude のサービスに送ることがあります。場所の文字・説明・参加者・会議のリンクは送りません。件名は、リンクと見えない制御文字を除いて、書かれたまま送ります。そのため、持ち主が件名に書いたほかの文字も同じ扱いになります。</p>
+
+<h2>3. Storage</h2>
+<p>Calendar events themselves are kept only in memory while the app is running and are not saved as files. The app keeps a local log of its conversations with the owner on the owner's PC for 30 days; answers that included event titles and times remain in that log for 30 days. The Google sign-in token is stored only on the owner's PC, encrypted with Windows Data Protection (DPAPI). The app has no server, and no calendar data is stored on any server operated by the app.</p>
+<p class="ja">予定そのものは、アプリが動いている間だけメモリに置き、ファイルには保存しません。持ち主の PC には、持ち主とのやり取りの記録が30日間残ります。予定の件名と時刻を含んだ答えは、その記録に30日間残ります。Google のログインの鍵は、持ち主の PC にだけ、Windows の暗号化（DPAPI）をかけて保存します。このアプリにはサーバーがなく、予定のデータをこのアプリのサーバーに保存することはありません。</p>
+
+<h2>4. Sharing</h2>
+<p>The app does not sell Google user data, does not use it for advertising, and does not share it with anyone except as described in section 2. The app itself does not use Google user data to train AI models. Data sent to Anthropic as described in section 2 is handled under Anthropic's terms and privacy policy.</p>
+<p class="ja">Google のユーザーデータを販売せず、広告に使わず、2. に書いた場合を除いてだれにも渡しません。このアプリ自身は、Google のユーザーデータを AI のモデルの学習に使いません。2. のとおり Anthropic に送ったデータは、Anthropic の利用規約とプライバシーポリシーのもとで扱われます。</p>
+
+<h2>5. Google API Services User Data Policy</h2>
+<p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p class="ja">Google の API から受け取った情報の利用と移転は、Limited Use（利用の制限）の要件を含む Google API Services User Data Policy に従います。</p>
+
+<h2>6. Revoking access and deleting data</h2>
+<p>Signing out in the app asks Google to revoke the token and deletes the token from the PC. Access can also be removed at any time at <a href="https://myaccount.google.com/connections">https://myaccount.google.com/connections</a>.</p>
+<p class="ja">アプリでログアウトすると、Google に鍵の取り消しを頼み、PC から鍵を消します。<a href="https://myaccount.google.com/connections">https://myaccount.google.com/connections</a> からも、いつでも許可を外せます。</p>
+
+<h2>7. Changes</h2>
+<p>If this policy changes, this page will be updated and the date above will change.</p>
+<p class="ja">この方針を変えるときは、このページを更新し、上の日付を変えます。</p>
+
+<footer>
+<p><a href="index.html">Home</a> | Contact / お問い合わせ: <a href="https://github.com/sinoakix/assistant-pages/issues">GitHub Issues</a></p>
+</footer>
+</body>
+</html>
